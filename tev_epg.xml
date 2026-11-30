@@ -1,13 +1,2 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv">
-    <channel id="TEV_2637">
-        <display-name>ARSENAL vs NACIONAL</display-name>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/d1afc27rvwcs6n1j2xja8er62u8z" />
-    </channel>
-    <programme start="20261129204000 -0300" stop="20261129235900 -0300" channel="TEV_2637">
-        <title lang="es">ARSENAL vs NACIONAL</title>
-        <desc lang="es">PLAY OFF DIVISIONAL PRIMERA “A”</desc>
-        <category lang="es">DIVISIONAL A</category>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/d1afc27rvwcs6n1j2xja8er62u8z" />
-    </programme>
-</tv>
+<tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv" />
