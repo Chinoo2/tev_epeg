@@ -1,29 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv">
-    <channel id="TEV_2641">
-        <display-name>LSB PLAY OFF: JUVENTUS vs SALTO URUGUAY</display-name>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/j5uu2dfp4u1wrvczbdlm5hgo8med" />
-    </channel>
-    <channel id="TEV_2640">
-        <display-name>SHOW DE GOLES</display-name>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/0y2imlyo8qbnwakxbipes3xk8hoc" />
-    </channel>
     <channel id="TEV_2642">
         <display-name>LSB PLAY OFF: FERRO CARRIL vs UNIVERSITARIO</display-name>
         <icon src="https://d3ne1crmm82j8l.cloudfront.net/zi22z296x9wb4bnhzct16c188axc" />
     </channel>
-    <programme start="20261130210000 -0300" stop="20261130235900 -0300" channel="TEV_2641">
-        <title lang="es">LSB PLAY OFF: JUVENTUS vs SALTO URUGUAY</title>
-        <desc lang="es">Basquetbol de primera </desc>
-        <category lang="es">BASQUETBOL</category>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/j5uu2dfp4u1wrvczbdlm5hgo8med" />
-    </programme>
-    <programme start="20261130210000 -0300" stop="20261130212000 -0300" channel="TEV_2640">
-        <title lang="es">SHOW DE GOLES</title>
-        <desc lang="es">TODOS LOS GOLES DE LA FECHA</desc>
-        <category lang="es">PROGRAMAS</category>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/0y2imlyo8qbnwakxbipes3xk8hoc" />
-    </programme>
     <programme start="20261201210000 -0300" stop="20261201235900 -0300" channel="TEV_2642">
         <title lang="es">LSB PLAY OFF: FERRO CARRIL vs UNIVERSITARIO</title>
         <desc lang="es">Basquetbol de primera </desc>
