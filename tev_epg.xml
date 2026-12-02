@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv">
-    <channel id="TEV_2642">
-        <display-name>LSB PLAY OFF: FERRO CARRIL vs UNIVERSITARIO</display-name>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/zi22z296x9wb4bnhzct16c188axc" />
+    <channel id="TEV_2644">
+        <display-name>AL ARO</display-name>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/3msssoox62wnqzost3qe97c90ttt" />
     </channel>
-    <programme start="20261201210000 -0300" stop="20261201235900 -0300" channel="TEV_2642">
-        <title lang="es">LSB PLAY OFF: FERRO CARRIL vs UNIVERSITARIO</title>
-        <desc lang="es">Basquetbol de primera </desc>
-        <category lang="es">BASQUETBOL</category>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/zi22z296x9wb4bnhzct16c188axc" />
+    <programme start="20261202190000 -0300" stop="20261202210000 -0300" channel="TEV_2644">
+        <title lang="es">AL ARO</title>
+        <desc lang="es">TODA LA INFO DEL BASQUETBOL DE PRIMERA </desc>
+        <category lang="es">PROGRAMAS</category>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/3msssoox62wnqzost3qe97c90ttt" />
     </programme>
 </tv>
