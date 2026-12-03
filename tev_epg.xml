@@ -1,13 +1,33 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv">
-    <channel id="TEV_2644">
-        <display-name>AL ARO</display-name>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/3msssoox62wnqzost3qe97c90ttt" />
+    <channel id="TEV_2647">
+        <display-name>LSB PLAY OFF: SALTO URUGUAY vs JUVENTUS</display-name>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/12n3g4e8gypqyhz36g3qiidk6h3o" />
     </channel>
-    <programme start="20261202190000 -0300" stop="20261202210000 -0300" channel="TEV_2644">
-        <title lang="es">AL ARO</title>
-        <desc lang="es">TODA LA INFO DEL BASQUETBOL DE PRIMERA </desc>
-        <category lang="es">PROGRAMAS</category>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/3msssoox62wnqzost3qe97c90ttt" />
+    <channel id="TEV_2645">
+        <display-name>NACIONAL vs ARSENAL</display-name>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/m14sok7ms9qbh419wxfs8kgutryn" />
+    </channel>
+    <channel id="TEV_2646">
+        <display-name>UNIVERSITARIO vs FERRO CARRIL</display-name>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/xqx6rn2xecd411shejgesdri3es6" />
+    </channel>
+    <programme start="20261203210000 -0300" stop="20261203235900 -0300" channel="TEV_2647">
+        <title lang="es">LSB PLAY OFF: SALTO URUGUAY vs JUVENTUS</title>
+        <desc lang="es">Basquetbol de primera </desc>
+        <category lang="es">BASQUETBOL</category>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/12n3g4e8gypqyhz36g3qiidk6h3o" />
+    </programme>
+    <programme start="20261205183000 -0300" stop="20261205235900 -0300" channel="TEV_2645">
+        <title lang="es">NACIONAL vs ARSENAL</title>
+        <desc lang="es">PLAY OFF: DIVISIONAL PRIMERA "A"</desc>
+        <category lang="es">DIVISIONAL A</category>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/m14sok7ms9qbh419wxfs8kgutryn" />
+    </programme>
+    <programme start="20261205211500 -0300" stop="20261205235000 -0300" channel="TEV_2646">
+        <title lang="es">UNIVERSITARIO vs FERRO CARRIL</title>
+        <desc lang="es">PLAY OFF: DIVISIONAL PRIMERA "A"</desc>
+        <category lang="es">DIVISIONAL A</category>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/xqx6rn2xecd411shejgesdri3es6" />
     </programme>
 </tv>
