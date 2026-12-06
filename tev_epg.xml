@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv">
-    <channel id="TEV_2651">
-        <display-name>ANTESALA DEL FUTBOL</display-name>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/ou5x1izpavabgx4x4l4ld6jtul4h" />
+    <channel id="TEV_2652">
+        <display-name>SHOW DE GOLES</display-name>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/pux6nazfmrvhey1sm0wsxbwkw6pt" />
     </channel>
-    <programme start="20261206113000 -0300" stop="20261206130500 -0300" channel="TEV_2651">
-        <title lang="es">ANTESALA DEL FUTBOL</title>
-        <desc lang="es">INFORMACION, MUSICA Y HUMOR</desc>
+    <programme start="20261207210000 -0300" stop="20261207235900 -0300" channel="TEV_2652">
+        <title lang="es">SHOW DE GOLES</title>
+        <desc lang="es">TODOS LOS GOLES DE LA FECHA</desc>
         <category lang="es">PROGRAMAS</category>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/ou5x1izpavabgx4x4l4ld6jtul4h" />
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/pux6nazfmrvhey1sm0wsxbwkw6pt" />
     </programme>
 </tv>
