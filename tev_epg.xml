@@ -1,23 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv">
-    <channel id="TEV_2649">
-        <display-name>NACIONAL vs ARSENAL</display-name>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/qmdny0v3eyphltu8ro9gv44whdik" />
+    <channel id="TEV_2651">
+        <display-name>ANTESALA DEL FUTBOL</display-name>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/ou5x1izpavabgx4x4l4ld6jtul4h" />
     </channel>
-    <channel id="TEV_2646">
-        <display-name>UNIVERSITARIO vs FERRO CARRIL</display-name>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/xqx6rn2xecd411shejgesdri3es6" />
-    </channel>
-    <programme start="20261205183000 -0300" stop="20261205234400 -0300" channel="TEV_2649">
-        <title lang="es">NACIONAL vs ARSENAL</title>
-        <desc lang="es">PLAY OFF DIVISIONAL PRIMERA "A"</desc>
-        <category lang="es">DIVISIONAL A</category>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/qmdny0v3eyphltu8ro9gv44whdik" />
-    </programme>
-    <programme start="20261205211500 -0300" stop="20261205235000 -0300" channel="TEV_2646">
-        <title lang="es">UNIVERSITARIO vs FERRO CARRIL</title>
-        <desc lang="es">PLAY OFF: DIVISIONAL PRIMERA "A"</desc>
-        <category lang="es">DIVISIONAL A</category>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/xqx6rn2xecd411shejgesdri3es6" />
+    <programme start="20261206113000 -0300" stop="20261206110500 -0300" channel="TEV_2651">
+        <title lang="es">ANTESALA DEL FUTBOL</title>
+        <desc lang="es">INFORMACION, MUSICA Y HUMOR</desc>
+        <category lang="es">PROGRAMAS</category>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/ou5x1izpavabgx4x4l4ld6jtul4h" />
     </programme>
 </tv>
