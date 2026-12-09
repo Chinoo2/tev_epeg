@@ -4,20 +4,10 @@
         <display-name>LSB PLAYOFF: FERRO VS JUVENTUS</display-name>
         <icon src="https://d3ne1crmm82j8l.cloudfront.net/2352lxaypayo8t25g13cii0at8uk" />
     </channel>
-    <channel id="TEV_2652">
-        <display-name>FUTBOL NUESTRO</display-name>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/kxdzcfpjnr2df4kby26kk3xrg7se" />
-    </channel>
     <programme start="20261208210000 -0300" stop="20261208235900 -0300" channel="TEV_2653">
         <title lang="es">LSB PLAYOFF: FERRO VS JUVENTUS</title>
         <desc lang="es">Partidos definitorios play off</desc>
         <category lang="es">BASQUETBOL</category>
         <icon src="https://d3ne1crmm82j8l.cloudfront.net/2352lxaypayo8t25g13cii0at8uk" />
-    </programme>
-    <programme start="20261208210000 -0300" stop="20261208235900 -0300" channel="TEV_2652">
-        <title lang="es">FUTBOL NUESTRO</title>
-        <desc lang="es">TODOS LOS GOLES Y DETALLES DE LA ULTIMA FECHA</desc>
-        <category lang="es">PROGRAMAS</category>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/kxdzcfpjnr2df4kby26kk3xrg7se" />
     </programme>
 </tv>
