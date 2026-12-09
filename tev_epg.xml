@@ -1,13 +1,2 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv">
-    <channel id="TEV_2653">
-        <display-name>LSB PLAYOFF: FERRO VS JUVENTUS</display-name>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/2352lxaypayo8t25g13cii0at8uk" />
-    </channel>
-    <programme start="20261208210000 -0300" stop="20261208235900 -0300" channel="TEV_2653">
-        <title lang="es">LSB PLAYOFF: FERRO VS JUVENTUS</title>
-        <desc lang="es">Partidos definitorios play off</desc>
-        <category lang="es">BASQUETBOL</category>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/2352lxaypayo8t25g13cii0at8uk" />
-    </programme>
-</tv>
+<tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv" />
