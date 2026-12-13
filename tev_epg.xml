@@ -1,14 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv">
-    <channel id="TEV_2658">
-        <display-name>NACIONAL vs FERRO CARRIL</display-name>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/kjw14979tby3i7m3hohezxdv6irr" />
+    <channel id="TEV_2659">
+        <display-name>ANTESALA DEL FUTBOL</display-name>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/6zv74zmzyzxni3m8wjjwy8yctggp" />
     </channel>
-    <programme start="20261212193000 -0300" stop="20261212235900 -0300" channel="TEV_2658">
-        <title lang="es">NACIONAL vs FERRO CARRIL</title>
-        <desc lang="es">Final de vuelta 
-Divisional primera “A”</desc>
-        <category lang="es">DIVISIONAL A</category>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/kjw14979tby3i7m3hohezxdv6irr" />
+    <programme start="20261213113000 -0300" stop="20261213130300 -0300" channel="TEV_2659">
+        <title lang="es">ANTESALA DEL FUTBOL</title>
+        <desc lang="es">INFORMACION, MUSICA Y HUMOR</desc>
+        <category lang="es">PROGRAMAS</category>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/6zv74zmzyzxni3m8wjjwy8yctggp" />
     </programme>
 </tv>
