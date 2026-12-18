@@ -1,2 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv" />
+<tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv">
+    <channel id="TEV_2662">
+        <display-name>LSB: CUARTA FINAL JUVENTUS vs FERRO CARRIL</display-name>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/2l883qxty0q10orwodm1ldgvieme" />
+    </channel>
+    <programme start="20261218210000 -0300" stop="20261218235900 -0300" channel="TEV_2662">
+        <title lang="es">LSB: CUARTA FINAL JUVENTUS vs FERRO CARRIL</title>
+        <desc lang="es">SERIE 2-1 A FAVOR DE LA CAPILLA</desc>
+        <category lang="es">BASQUETBOL</category>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/2l883qxty0q10orwodm1ldgvieme" />
+    </programme>
+</tv>
