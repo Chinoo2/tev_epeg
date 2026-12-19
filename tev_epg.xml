@@ -1,2 +1,24 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv" />
+<tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv">
+    <channel id="TEV_2665">
+        <display-name>NACIONAL vs ARSENAL</display-name>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/ipsr5bitrr29l03m8m26xx5jgb58" />
+    </channel>
+    <channel id="TEV_2664">
+        <display-name>270 años de Salto: CHACHO RAMOS</display-name>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/9aux9muyr4tvhrnjgbseo0yj7oq0" />
+    </channel>
+    <programme start="20261219183000 -0300" stop="20261219235900 -0300" channel="TEV_2665">
+        <title lang="es">NACIONAL vs ARSENAL</title>
+        <desc lang="es">Primera final del campeonato 2026</desc>
+        <category lang="es">DIVISIONAL A</category>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/ipsr5bitrr29l03m8m26xx5jgb58" />
+    </programme>
+    <programme start="20261220200000 -0300" stop="20261220235900 -0300" channel="TEV_2664">
+        <title lang="es">270 años de Salto: CHACHO RAMOS</title>
+        <desc lang="es">Continúan los festejos de los 270 años de Salto. Varios artístas y el cierre del Chacho Ramos.
+</desc>
+        <category lang="es">EVENTOS</category>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/9aux9muyr4tvhrnjgbseo0yj7oq0" />
+    </programme>
+</tv>
