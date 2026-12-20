@@ -1,19 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv">
-    <channel id="TEV_2666">
-        <display-name>ANTESALA DEL FUTBOL</display-name>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/m4fv4vmeoq80by9a71zrx7aqwlqj" />
-    </channel>
     <channel id="TEV_2664">
         <display-name>270 años de Salto: CHACHO RAMOS</display-name>
         <icon src="https://d3ne1crmm82j8l.cloudfront.net/9aux9muyr4tvhrnjgbseo0yj7oq0" />
     </channel>
-    <programme start="20261220113000 -0300" stop="20261220130500 -0300" channel="TEV_2666">
-        <title lang="es">ANTESALA DEL FUTBOL</title>
-        <desc lang="es">ANTESALA DEL FUTBOL</desc>
-        <category lang="es">PROGRAMAS</category>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/m4fv4vmeoq80by9a71zrx7aqwlqj" />
-    </programme>
     <programme start="20261220200000 -0300" stop="20261220235900 -0300" channel="TEV_2664">
         <title lang="es">270 años de Salto: CHACHO RAMOS</title>
         <desc lang="es">Continúan los festejos de los 270 años de Salto. Varios artístas y el cierre del Chacho Ramos.
