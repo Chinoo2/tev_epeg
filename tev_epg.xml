@@ -1,13 +1,2 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv">
-    <channel id="TEV_2667">
-        <display-name>LSB: LA GRAN FINAL </display-name>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/idpj4mb8e4lvgxlxkmc2h7qvyxi0" />
-    </channel>
-    <programme start="20261222204400 -0300" stop="20261222235900 -0300" channel="TEV_2667">
-        <title lang="es">LSB: LA GRAN FINAL </title>
-        <desc lang="es">Ferro Carril y Juventus definen el campeonato</desc>
-        <category lang="es">BASQUETBOL</category>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/idpj4mb8e4lvgxlxkmc2h7qvyxi0" />
-    </programme>
-</tv>
+<tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv" />
