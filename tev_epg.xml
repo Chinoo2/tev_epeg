@@ -1,2 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv" />
+<tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv">
+    <channel id="TEV_2702">
+        <display-name>ARSENAL vs NACIONAL</display-name>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/75y14hj61mpkjvwvammcuynit16z" />
+    </channel>
+    <programme start="20261227193000 -0300" stop="20261227235900 -0300" channel="TEV_2702">
+        <title lang="es">ARSENAL vs NACIONAL</title>
+        <desc lang="es">La gran final 2026</desc>
+        <category lang="es">DIVISIONAL A</category>
+        <icon src="https://d3ne1crmm82j8l.cloudfront.net/75y14hj61mpkjvwvammcuynit16z" />
+    </programme>
+</tv>
