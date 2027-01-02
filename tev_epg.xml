@@ -1,13 +1,2 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv">
-    <channel id="TEV_2705">
-        <display-name>AHORA TODO PUEDE PASAR</display-name>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/plpc203hvocpuzrtjw3yv6uibolg" />
-    </channel>
-    <programme start="20270101200000 -0300" stop="20270101211100 -0300" channel="TEV_2705">
-        <title lang="es">AHORA TODO PUEDE PASAR</title>
-        <desc lang="es">AHORA TODO PUEDE PASAR</desc>
-        <category lang="es">PROGRAMAS</category>
-        <icon src="https://d3ne1crmm82j8l.cloudfront.net/plpc203hvocpuzrtjw3yv6uibolg" />
-    </programme>
-</tv>
+<tv generator-info-name="Todo En Vivo EPG" generator-info-url="https://todoenvivo.plag.tv" />
